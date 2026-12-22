@@ -1,0 +1,76 @@
+# SCM Status Accounting Record
+
+## Project Information
+
+- Project: Insurance System
+- Course: TMA4093 Software Maintenance and Configuration Management
+- Group: 9
+- Maintained Version: v1.1 (planned)
+- Baseline Version: v1.0-baseline
+- Status Accounting Coordinator: Asha binti Aziz
+- Last Updated: 22 December 2026
+
+## 1. Purpose
+
+This document records the progress of the four maintenance Change Requests (CR-01 to CR-04) for the Insurance System.
+
+The purpose of status accounting is to track each change request from its initial proposal until its completion.
+
+All statuses are based on the GitHub Project Board and will be updated as the maintenance simulation progresses.
+
+## 2. Change Request Status
+
+| CR ID | Issue | Maintenance Category | Current Status | Remarks |
+|---|---|---|---|---|
+| CR-01 | #3 | Corrective | Proposed | Awaiting approval before implementation. |
+| CR-02 | #1 | Adaptive | Approved | Approved and ready for implementation. |
+| CR-03 | Not yet available | Perfective | Not recorded | Issue not visible on the project board. |
+| CR-04 | #2 | Preventive | Approved | Approved and ready for implementation. |
+
+## 3. SCM Workflow
+
+Each Change Request follows the agreed SCM workflow:
+
+1. Proposed
+2. Approved
+3. In Progress
+4. In Review
+5. Merged
+6. Closed
+
+The status of each Change Request is updated on the GitHub Project Board as it progresses.
+
+## 4. Status Update History
+
+| Date | CR ID | Status | Description |
+|---|---|---|---|
+| 22 Dec 2026 | CR-01 | Proposed | Issue #3 is awaiting approval. |
+| 22 Dec 2026 | CR-02 | Approved | Issue #1 is recorded as approved. |
+| 22 Dec 2026 | CR-03 | Not recorded | No CR-03 card visible on the project board. |
+| 22 Dec 2026 | CR-04 | Approved | Issue #2 is recorded as approved. |
+
+## 5. Status Accounting Procedure
+
+The status accounting coordinator monitors the GitHub Project Board and records changes to the status of each CR.
+
+When a Change Request progresses to another stage, its status is updated on the project board and recorded in this document.
+
+All status updates should correspond to actual GitHub evidence, including Issues, commits, Pull Requests, reviews, and merges.
+
+## 6. Evidence
+
+GitHub Repository:
+https://github.com/sealyms29/insurance-system
+
+GitHub Project Board:
+https://github.com/users/sealyms29/projects/3
+
+GitHub Issues:
+https://github.com/sealyms29/insurance-system/issues
+
+## 7. Notes
+
+- All four Change Requests are part of a maintenance simulation.
+- The project does not require complete functional implementation.
+- Statuses will be updated when new evidence becomes available.
+- The v1.1 release will only be published after the required configuration audit has passed.

@@ -22,7 +22,7 @@ All statuses are based on the GitHub Project Board and will be updated as the ma
 
 | CR ID | Issue | Maintenance Category | Current Status | Remarks |
 |---|---|---|---|---|
-| CR-01 | #3 | Corrective | Proposed | Awaiting approval before implementation. |
+| CR-01 | #3 | Corrective | Approved | Approved and ready for implementation. |
 | CR-02 | #1 | Adaptive | Approved | Approved and ready for implementation. |
 | CR-03 | Not yet available | Perfective | Not recorded | Issue not visible on the project board. |
 | CR-04 | #2 | Preventive | Approved | Approved and ready for implementation. |
@@ -48,6 +48,7 @@ The status of each Change Request is updated on the GitHub Project Board as it p
 | 22 Dec 2026 | CR-02 | Approved | Issue #1 is recorded as approved. |
 | 22 Dec 2026 | CR-03 | Not recorded | No CR-03 card visible on the project board. |
 | 22 Dec 2026 | CR-04 | Approved | Issue #2 is recorded as approved. |
+| 22 Dec 2026 | CR-01 | Approved | Issue #3 moved from Proposed to Approved on the GitHub Project Board. |
 
 ## 5. Status Accounting Procedure
 

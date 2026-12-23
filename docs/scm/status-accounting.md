@@ -22,7 +22,7 @@ All statuses are based on the GitHub Project Board and will be updated as the ma
 
 | CR ID | Issue | Maintenance Category | Current Status | Remarks |
 |---|---|---|---|---|
-| CR-01 | #3 | Corrective | In Review | Pull Request opened; awaiting review. Duplicate CR-01 card (#4) requires confirmation. |
+| CR-01 | #3 | Corrective | Merged | PR #4 merged into main; verification evidence committed. |
 | CR-02 | #1 | Adaptive | Approved | Approved and ready for implementation. |
 | CR-03 | #5 | Perfective | Approved | Issue created and approved. |
 | CR-04 | #2 | Preventive | Approved | Approved and ready for implementation. |
@@ -52,6 +52,7 @@ The status of each Change Request is updated on the GitHub Project Board as it p
 | 23 Dec 2026 | CR-01 | In Review | Issue #3 moved to In Review, PR #4 is linked on the board. |
 | 23 Dec 2026 | CR-03 | Approved | Issue #5 is now recorded as approved. |
 | 23 Dec 2026 | CR-01 | Needs clarification | Another CR-01 card (#4) appears in In Review. Confirm whether it is a duplicate. |
+| 23 Dec 2026 | CR-01 | Merged | PR #4 merged into main (commit 233e7a8). |
 
 ## 5. Status Accounting Procedure
 

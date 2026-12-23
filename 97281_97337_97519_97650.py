@@ -1,3 +1,4 @@
+import sys
 import getpass
 from datetime import datetime
 
@@ -355,16 +356,22 @@ class InsuranceSystem:
             else:
                 print("Invalid option. Please try again.")
 
+    # SIMULATED CR-02: use input() when getpass is not supported
+    def read_password(self, prompt):
+        if sys.stdin.isatty():
+            return getpass.getpass(prompt)
+        return input(prompt)
+
     def display_login(self):
         username = input("Enter username: ")
-        password = getpass.getpass("Enter password: ")
+        password = self.read_password("Enter password: ")
         role = self.auth.login(username, password)
         if role:
             self.display_main_system_menu(role)
 
     def display_register(self):
         username = input("Enter username: ")
-        password = getpass.getpass("Enter password: ")
+        password = self.read_password("Enter password: ")
     
         print("Select role:")
         roles = ["Customer", "Admin", "Agent", "Underwriter", "Claim Adjuster"]

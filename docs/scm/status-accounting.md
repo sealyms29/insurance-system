@@ -52,7 +52,7 @@ The status of each Change Request is updated on the GitHub Project Board as it p
 | 23 Dec 2026 | CR-01 | In Review | Issue #3 moved to In Review, PR #4 is linked on the board. |
 | 23 Dec 2026 | CR-03 | Approved | Issue #5 is now recorded as approved. |
 | 23 Dec 2026 | CR-01 | Needs clarification | Another CR-01 card (#4) appears in In Review. Confirm whether it is a duplicate. |
-| 23 Dec 2026 | CR-01 | Merged | PR #4 merged into main (commit 233e7a8). |
+| 23 Dec 2026 | CR-01 | Merged | PR #4 merged into main (commit 233e7a8), Project Board updated |
 
 ## 5. Status Accounting Procedure
 

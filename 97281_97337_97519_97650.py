@@ -381,7 +381,7 @@ class InsuranceSystem:
         except ValueError:
             print("Invalid input. Please enter a number.")
         # SIMULATED CR-01: Reword registration prompt to "Press Enter"
-        input("Press any key to return to the main menu...")
+        input("Press Enter to return to the main menu...")
 
     def display_main_system_menu(self, role):
         while True:

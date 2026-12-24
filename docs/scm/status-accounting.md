@@ -22,9 +22,9 @@ All statuses are based on the GitHub Project Board and will be updated as the ma
 
 | CR ID | Issue | Maintenance Category | Current Status | Remarks |
 |---|---|---|---|---|
-| CR-01 | #3 | Corrective | Merged | PR #4 merged into main; verification evidence committed. |
-| CR-02 | #1 | Adaptive | Approved | Approved and ready for implementation. |
-| CR-03 | #5 | Perfective | Approved | Issue created and approved. |
+| CR-01 | #3 | Corrective | Merged | PR #4 merged into main and verification evidence committed. |
+| CR-02 | #1 | Adaptive | In Review | PR #6 opened and awaiting review. |
+| CR-03 | #5 | Perfective | In Review | PR #7 opened and awaiting review. |
 | CR-04 | #2 | Preventive | Approved | Approved and ready for implementation. |
 
 ## 3. SCM Workflow
@@ -53,6 +53,8 @@ The status of each Change Request is updated on the GitHub Project Board as it p
 | 23 Dec 2026 | CR-03 | Approved | Issue #5 is now recorded as approved. |
 | 23 Dec 2026 | CR-01 | Needs clarification | Another CR-01 card (#4) appears in In Review. Confirm whether it is a duplicate. |
 | 23 Dec 2026 | CR-01 | Merged | PR #4 merged into main (commit 233e7a8), Project Board updated |
+| 24 Dec 2026 | CR-02 | In Review | PR #6 opened and awaiting review. |
+| 24 Dec 2026 | CR-03 | In Review | PR #7 opened and awaiting review. |
 
 ## 5. Status Accounting Procedure
 

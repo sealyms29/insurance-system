@@ -367,7 +367,7 @@ class InsuranceSystem:
         password = self.read_password("Enter password: ")
         role = self.auth.login(username, password)
         if role:
-            self.display_main_system_menu(role)
+            self.display_main_system_menu(role, username)  # SIMULATED CR-03: pass username
 
     def display_register(self):
         username = input("Enter username: ")
@@ -390,7 +390,7 @@ class InsuranceSystem:
         # SIMULATED CR-01: Reword registration prompt to "Press Enter"
         input("Press Enter to return to the main menu...")
 
-    def display_main_system_menu(self, role):
+    def display_main_system_menu(self, role, username=None):
         while True:
             print("---------------------------------")
             print("| Insurance System Main Menu     |")
@@ -423,7 +423,7 @@ class InsuranceSystem:
             option = input("Select an option: ")
 
             if option == "1" and role == "Customer":
-                self.display_claim_management()
+                self.display_claim_management(username)
             elif option == "2" and role == "Customer":
                 self.display_policy_management()
             elif option == "3" and role == "Customer":
@@ -488,7 +488,7 @@ class InsuranceSystem:
             else:
                 print("Invalid option. Please try again.")
 
-    def display_claim_management(self):
+    def display_claim_management(self, username=None):
         while True:
             print("---------------------------------")
             print("| Claim Management Menu         |")
@@ -499,9 +499,9 @@ class InsuranceSystem:
             print("4. Back to Main Menu")
             option = input("Select an option: ")
             if option == "1":
-                self.claim_management.file_claim()
+                self.claim_management.file_claim(username)
             elif option == "2":
-                self.claim_management.view_claims()
+                self.claim_management.view_claims(username=username)
             elif option == "3":
                 self.claim_management.delete_claim()
             elif option == "4":
@@ -644,7 +644,7 @@ class ClaimManagement:
         self.claims = []
         self.claim_id_counter = 1
 
-    def file_claim(self):
+    def file_claim(self, username=None):
         if self.claim_id_counter > 1000:
             print("Error: Maximum claim ID limit reached (1000).")
             return
@@ -669,16 +669,21 @@ class ClaimManagement:
             "Date of Incident": date_of_incident,
             "Description": description,
             "Amount Claimed": amount_claimed,
-            "Claim Status": claim_status
+            "Claim Status": claim_status,
+            "Filed By": username  # SIMULATED CR-03: record filer
         }
         self.claims.append(claim)
         print("Claim filed successfully! Here are the details: ")
         for key, value in claim.items():
-            if key != "Claim Status":
+            if key not in ("Claim Status", "Filed By"):
                 print(f"{key}: {value}")
 
-    def view_claims(self, role=None):
-        if not self.claims:
+    def view_claims(self, role=None, username=None):
+        # SIMULATED CR-03: show customers only their own claims
+        claims = self.claims
+        if username is not None:
+            claims = [c for c in claims if c.get("Filed By") == username]
+        if not claims:
             print("No claims have been filed yet.")
         else:
             print("Here are the filed claims:")
@@ -689,7 +694,7 @@ class ClaimManagement:
             print("-" * 100)  # Line separator
 
             # Print claim data
-            for claim in self.claims:
+            for claim in claims:
                 # Filter claims for customers to avoid showing rejected ones
                 if role != "Customer" or claim.get("Claim Status") != "Rejected":
                     print(f"{claim['Claim ID']:<12} {claim['Claim Type']:<15} {claim['Date of Incident']:<20} {claim['Description']:<30} {claim['Amount Claimed']:<15} {claim['Claim Status']:<15}")

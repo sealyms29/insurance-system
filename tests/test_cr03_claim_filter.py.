@@ -1,0 +1,42 @@
+# SIMULATED CR-03: customers see only their own claims
+import contextlib
+import importlib.util
+import io
+import pathlib
+import unittest
+from unittest.mock import patch
+
+SOURCE = pathlib.Path(__file__).resolve().parents[1] / "97281_97337_97519_97650.py"
+spec = importlib.util.spec_from_file_location("insurance", SOURCE)
+insurance = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(insurance)
+
+
+class ClaimFilterTest(unittest.TestCase):
+    def setUp(self):
+        self.claims = insurance.ClaimManagement()
+        with contextlib.redirect_stdout(io.StringIO()):
+            for user, text in (("alice", "alice-claim"), ("bob", "bob-claim")):
+                with patch("builtins.input", side_effect=["Medical", "2026-12-01", text, "100"]):
+                    self.claims.file_claim(user)
+
+    def view(self, **kwargs):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.claims.view_claims(**kwargs)
+        return out.getvalue()
+
+    def test_customer_sees_only_own_claims(self):
+        out = self.view(username="alice")
+        self.assertIn("alice-claim", out)
+        self.assertNotIn("bob-claim", out)
+
+    def test_staff_see_all_claims(self):
+        for role in (None, "Claim Adjuster"):
+            out = self.view(role=role)
+            self.assertIn("alice-claim", out)
+            self.assertIn("bob-claim", out)
+
+
+if __name__ == "__main__":
+    unittest.main()

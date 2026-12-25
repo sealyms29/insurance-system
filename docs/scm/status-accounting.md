@@ -25,7 +25,7 @@ All statuses are based on the GitHub Project Board and will be updated as the ma
 | CR-01 | #3 | Corrective | Merged | PR #4 merged into main and verification evidence committed. |
 | CR-02 | #1 | Adaptive | In Review | PR #6 opened and awaiting review. |
 | CR-03 | #5 | Perfective | In Review | PR #7 opened and awaiting review. |
-| CR-04 | #2 | Preventive | In Review | PR #8 linked; awaiting review. |
+| CR-04 | #2 | Preventive | In Review | PR #8 linked and awaiting review. |
 
 ## 3. SCM Workflow
 

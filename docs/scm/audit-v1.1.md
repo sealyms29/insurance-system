@@ -36,4 +36,4 @@
 
 ## Overall result
 
-**Passed with recorded deviations (N1, N2). Cleared for v1.1 (demonstration only).**
+**Passed with recorded deviations (N1, N2) and one verification limitation (N3). Cleared for v1.1 (demonstration only).**

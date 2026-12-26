@@ -60,6 +60,7 @@ The status of each Change Request is updated on the GitHub Project Board as it p
 | 25 Dec 2026 | CR-02 | Closed | Issue #1 closed after PR #6 was merged. |
 | 25 Dec 2026 | CR-03 | Closed | Issue #5 closed after PR #7 was merged. |
 | 25 Dec 2026 | CR-04 | Closed | Issue #2 closed after PR #8 was merged. |
+| 26 Dec 2026 | All   | Released | v1.1 tagged and released after audit. |
 
 ## 5. Status Accounting Procedure
 

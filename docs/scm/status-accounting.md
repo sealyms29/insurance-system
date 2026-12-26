@@ -87,3 +87,15 @@ https://github.com/sealyms29/insurance-system/issues
 - The project does not require complete functional implementation.
 - Statuses will be updated when new evidence becomes available.
 - The v1.1 release will only be published after the required configuration audit has passed.
+
+## 8. Release Status
+
+- Release Version: v1.1
+- Release Type: Demonstration-only pre-release
+- Release Date: 26 December 2026
+- Release Status: Published
+- Configuration Audit: Passed with recorded deviations (N1 and N2)
+- Release Tag: v1.1
+- Release URL: https://github.com/sealyms29/insurance-system/releases/tag/v1.1
+
+All four Change Requests were merged into the main branch and their corresponding Issues were closed before the release was published.

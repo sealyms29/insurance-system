@@ -4,7 +4,7 @@ All notable maintenance changes to the Insurance System are documented in this f
 
 This changelog supports the TMA4093 Software Maintenance and Configuration Management project for Group 9.
 
-## [Unreleased] - v1.1 Maintenance Changes
+## [v1.1] - 26 December 2026
 
 This section records the completed maintenance changes intended for the upcoming v1.1 demonstration release.
 

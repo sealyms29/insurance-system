@@ -22,10 +22,10 @@ All statuses are based on the GitHub Project Board and will be updated as the ma
 
 | CR ID | Issue | Maintenance Category | Current Status | Remarks |
 |---|---|---|---|---|
-| CR-01 | #3 | Corrective | Merged | PR #4 merged into main and verification evidence committed. |
-| CR-02 | #1 | Adaptive | In Review | PR #6 opened and awaiting review. |
-| CR-03 | #5 | Perfective | In Review | PR #7 opened and awaiting review. |
-| CR-04 | #2 | Preventive | In Review | PR #8 linked and awaiting review. |
+| CR-01 | #3 | Corrective | Closed | PR #4 merged into main and Issue #3 closed. |
+| CR-02 | #1 | Adaptive | Closed | PR #6 merged into main and Issue #1 closed. |
+| CR-03 | #5 | Perfective | Closed | PR #7 merged into main and Issue #5 closed. |
+| CR-04 | #2 | Preventive | Closed | PR #8 merged into main and Issue #2 closed. |
 
 ## 3. SCM Workflow
 
@@ -56,6 +56,10 @@ The status of each Change Request is updated on the GitHub Project Board as it p
 | 24 Dec 2026 | CR-02 | In Review | PR #6 opened and awaiting review. |
 | 24 Dec 2026 | CR-03 | In Review | PR #7 opened and awaiting review. |
 | 25 Dec 2026 | CR-04 | In Review | PR #8 linked to Issue #2 and awaiting review. |
+| 25 Dec 2026 | CR-01 | Closed | Issue #3 closed after PR #4 was merged. |
+| 25 Dec 2026 | CR-02 | Closed | Issue #1 closed after PR #6 was merged. |
+| 25 Dec 2026 | CR-03 | Closed | Issue #5 closed after PR #7 was merged. |
+| 25 Dec 2026 | CR-04 | Closed | Issue #2 closed after PR #8 was merged. |
 
 ## 5. Status Accounting Procedure
 

@@ -21,7 +21,7 @@ This section records the completed maintenance changes intended for the upcoming
 - Description: Support password input when running the system in PyCharm.
 - Status: Merged into main and Issue #1 closed.
 - Evidence: PR #6 merged into main.
-- 
+  
 ### CR-03: Perfective Maintenance
 - Issue: #5
 - Pull Request: #7

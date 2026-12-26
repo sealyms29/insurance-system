@@ -6,7 +6,7 @@ This changelog supports the TMA4093 Software Maintenance and Configuration Manag
 
 ## [v1.1] - 26 December 2026
 
-This section records the completed maintenance changes intended for the upcoming v1.1 demonstration release.
+This section records the four completed maintenance changes included in the v1.1 demonstration pre-release.
 
 ### CR-01: Corrective Maintenance
 - Issue: #3
@@ -45,7 +45,7 @@ This section records the completed maintenance changes intended for the upcoming
 
 ## Notes
 
-- This project demonstrates software maintenance and configuration management practices.
-- Version v1.1 is intended for demonstration purposes.
 - All four Change Requests have been merged into main and their corresponding Issues have been closed.
-- The final v1.1 release will be documented after the required reviews, merges, and configuration audit are completed.
+- Version v1.1 was published as a demonstration-only pre-release.
+- The configuration audit passed with recorded deviations (N1 and N2).
+- The release is not intended for production use.
